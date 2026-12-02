@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch Video</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080811;
+    color: white;
+    min-height: 100vh;
+}
+
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.82);
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+    padding: 20px;
+    animation: fadeIn .5s ease;
+}
+
+.popup {
+    width: 100%;
+    max-width: 390px;
+    background: linear-gradient(145deg,#17172b,#090914);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 24px;
+    padding: 35px 25px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 0 60px rgba(110,70,255,.22);
+    animation: slideUp .6s ease;
+}
+
+.close {
+    position: absolute;
+    top: 13px;
+    right: 17px;
+    color: #aaa;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.tag {
+    display: inline-block;
+    background: rgba(130,90,255,.15);
+    border: 1px solid rgba(150,110,255,.4);
+    color: #b9a4ff;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.video-icon {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    margin: auto auto 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg,#8b5cff,#5127db);
+    box-shadow: 0 0 35px rgba(130,80,255,.55);
+    font-size: 35px;
+}
+
+h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+    letter-spacing: .5px;
+}
+
+.description {
+    color: #aaaabe;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.watch-btn {
+    display: block;
+    width: 100%;
+    padding: 18px;
+    border-radius: 14px;
+    background: linear-gradient(100deg,#8c5cff,#5730e8);
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    box-shadow: 0 8px 30px rgba(105,65,255,.35);
+    transition: .3s;
+}
+
+.watch-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(105,65,255,.6);
+}
+
+.footer {
+    color: #66667c;
+    font-size: 10px;
+    margin-top: 20px;
+    letter-spacing: 1px;
+}
+
+@keyframes fadeIn {
+    from {opacity:0}
+    to {opacity:1}
+}
+
+@keyframes slideUp {
+    from {
+        opacity:0;
+        transform:translateY(35px) scale(.95);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+</style>
+   <script data-cfasync="false" async type="text/javascript" src="//yz.rashfulexplees.com/reIdBPiP3WWP0/161443"></script>
+</head>
+
+<body>
+
+<div class="popup-overlay" id="popup">
+    <div class="popup">
+
+        <button class="close"
+        onclick="closePopup()"
+        aria-label="Close popup">&times;</button>
+
+        <div class="tag">SPONSORED CONTENT</div>
+
+        <div class="video-icon">▶</div>
+
+        <h2>READY TO WATCH?</h2>
+
+        <p class="description">
+            Discover something interesting.
+            Click below to watch the featured video.
+        </p>
+
+        <a href=""
+           target="_blank"
+           rel="noopener noreferrer"
+           class="watch-btn">
+            ▶ WATCH VIDEO
+        </a>
+
+        <div class="footer">
+            FEATURED VIDEO EXPERIENCE
+        </div>
+
+    </div>
+</div>
+
+<script>
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
